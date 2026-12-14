@@ -1,91 +1,104 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: "Andre Queiroz's Resume"
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Andre Queiroz
+
+Marketing Student | Business Analytics | Data Science
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+Rexburg, ID | (208) 671-1530 |
+<a href="mailto:andrequeirozsud@gmail.com">andrequeirozsud@gmail.com</a> |
+<a href="https://www.linkedin.com/in/andrequeiroz">LinkedIn</a> |
+<a href="https://github.com/anbqueiroz">GitHub</a>
 </div>
 
+## Professional Summary
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Multilingual marketing student with experience in HR operations, business analytics, project coordination, AI content evaluation, and customer engagement. Skilled in Excel, Python, SQL, and Power BI, with experience using data to support decisions, improve processes, and collaborate across teams.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected Winter 2027`
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+__Brigham Young University–Idaho__, Rexburg, ID
 
-- Sizar
+B.S. in Marketing, Business Analytics emphasis/minor  
+Data Science Certificate in progress  
+GPA: 3.98/4.00
 
-`1667 - death`
-__Trinity College, Cambridge__
+`2025`
 
-- Fellow
+__Ensign College__
 
+Associate's Degree in Social Media Marketing
 
+## Professional Experience
 
-## Awards
+### HR Assistant, Online Hiring
 
-`2012`
-President, *Royal Society*, London, UK
+__Brigham Young University–Idaho__, Rexburg, ID  
+`September 2024 – Present`
 
-Associate, *French Academy of Science*, Paris, France
+- Coordinate applicant screening, recruitment tracking, and onboarding for online faculty.
+- Maintain accurate hiring records and professional communications.
+- Built Excel tracking workflows that reduced reporting errors by 25%.
+- Analyze applicant and hiring data to support operational decisions.
+- Identify process bottlenecks and recommend workflow and automation improvements.
 
+### Assistant Project Manager, Translation & Localization
 
+__Brigham Young University–Idaho__, Rexburg, ID  
+`April 2025 – December 2025`
 
-## Publications
+- Coordinated Portuguese translation and localization of BYU–Pathway Worldwide learning materials for audiences in Brazil.
+- Edited instructional media using ScreenPal.
+- Supported quality assurance, cultural accuracy, and delivery workflows.
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+### AI Trainer & Content Evaluator
 
-### Journals
+__Outlier / Alignerr__, Remote  
+`August 2023 – Present`
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+- Evaluated and refined AI-generated content in Portuguese, English, and Spanish.
+- Provided structured feedback regarding accuracy, clarity, and contextual relevance.
+- Contributed to multilingual AI evaluation projects associated with a reported 15% improvement in model accuracy.
 
-`1669`
-Lectiones opticæ.
+### Event Manager & Receptionist
 
-etc. etc. etc.
+__El Misti Hostels__, Brazil  
+`September 2023 – April 2024`
 
-### Patents
+- Planned and promoted guest events, increasing attendance by 40%.
+- Coordinated event logistics and international guest communications.
+- Managed reservations, front-desk service, and customer inquiries in three languages.
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+### Customer Service Representative
 
+__Balance of Nature__, Utah  
+`August 2022 – December 2022`
 
-## Occupation
+- Used CRM tools to resolve customer inquiries and support positive service experiences.
+- Collaborated with team members to improve customer service processes.
 
-`1600`
-__Royal Mint__, London
+## Business Projects & Leadership
 
-- Warden
-- Minted coins
+### Integrated Business Core Student-Run Business
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+__Divinely Crafted — BYU–Idaho__, Rexburg, ID  
+`Fall 2026`
 
+- Served in HR, Finance, and Chief Marketing Officer roles for a student-run business.
+- Coordinated employee availability and staffing schedules.
+- Designed customer surveys and supported marketing and operational decisions.
+- Used performance data and customer feedback to improve business strategy.
+- Created promotional content, presentations, and social media campaigns.
 
+## Skills
 
-<!-- ### Footer
+**Analytics & Technology:** Excel — MyEducator Certified, Python, SQL, Power BI, Microsoft Office, CRM systems, ScreenPal
 
-Last updated: May 2013 -->
+**Business:** Recruitment and onboarding, data analysis, market research, project coordination, event marketing, process improvement
+
+**Languages:** Portuguese — Native, English — Fluent, Spanish — Fluent, French — Beginner
